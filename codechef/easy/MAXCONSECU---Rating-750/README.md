@@ -50,7 +50,7 @@ The two `1`s at positions 2 and 3 are consecutive, so the maximum streak is `2`.
 **Language:** c_cpp  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-15T12:32:16.041Z  
+**Submitted:** 2026-12-15T12:32:22.175Z  
 
 ```c_cpp
 int findMaxConsecutiveOnes(vector<int>& nums) {
