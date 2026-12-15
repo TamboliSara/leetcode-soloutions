@@ -1,0 +1,29 @@
+#include <iostream>
+#include <vector>
+#include <algorithm>
+
+using namespace std;
+
+class Solution {
+public:
+    int countNonMinimum(vector<int>& nums) {
+        if (nums.empty()) return 0;
+
+        // Find the minimum element in the array
+        int min_val = nums[0];
+        for (int num : nums) {
+            min_val = min(min_val, num);
+        }
+
+        // Count how many elements are strictly greater than the minimum value.
+        // Each of these elements will need one operation to be changed to min_val.
+        int operations = 0;
+        for (int num : nums) {
+            if (num > min_val) {
+                operations++;
+            }
+        }
+
+        return operations;
+    }
+};
