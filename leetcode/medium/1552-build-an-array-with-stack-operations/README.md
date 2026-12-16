@@ -76,8 +76,8 @@ The answers that read integer 3 from the stream are not accepted.
 
 **Language:** C++  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 10.7 MB (beats 56.80%)  
-**Submitted:** 2026-12-16T16:20:45.689Z  
+**Memory:** 10.7 MB (beats 23.55%)  
+**Submitted:** 2026-12-16T16:22:45.174Z  
 
 ```cpp
 class Solution {
@@ -85,7 +85,7 @@ public:
     vector<string> buildArray(vector<int>& target, int n) {
         vector<string> operations;
         int stream = 1;
-        
+
         for (int num : target) {
             while (stream < num) {
                 operations.push_back("Push");
@@ -95,7 +95,7 @@ public:
             operations.push_back("Push");
             stream++;
         }
-        
+
         return operations;
     }
 };
