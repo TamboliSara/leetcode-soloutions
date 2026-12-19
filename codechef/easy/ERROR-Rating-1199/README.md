@@ -47,9 +47,9 @@ Good
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0.14 s  
+**Runtime:** 0.13 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-19T14:19:26.413Z  
+**Submitted:** 2026-12-19T14:20:27.597Z  
 
 ```cpp
 #include <bits/stdc++.h>
