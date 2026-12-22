@@ -56,9 +56,9 @@ Output
 ## Solution
 
 **Language:** C++  
-**Runtime:** 0.03 s  
+**Runtime:** 0.01 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-22T10:44:44.591Z  
+**Submitted:** 2026-12-22T11:02:35.190Z  
 
 ```cpp
 #include <iostream>
