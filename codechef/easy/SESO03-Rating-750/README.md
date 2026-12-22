@@ -40,7 +40,7 @@ No
 **Language:** C++  
 **Runtime:** 0.00 s  
 **Memory:** N/A  
-**Submitted:** 2026-12-17T16:49:06.196Z  
+**Submitted:** 2026-12-22T11:11:53.459Z  
 
 ```cpp
 #include <iostream>
